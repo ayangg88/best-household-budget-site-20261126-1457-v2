@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1b2a4a">
+  <title>HearthLedger — Household budget</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#dashboard"><span class="brand-mark">H</span><span>Hearth<span class="brand-light">Ledger</span><small>HOUSEHOLD FINANCE</small></span></a>
+    <div class="home-tag"><span class="avatar">M</span><span><b>The Morgan home</b><small>November 2026</small></span><span class="chevron">⌄</span></div>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#dashboard" data-view="dashboard"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 9 7-6 7 6v8H5V9M8 17v-5h4v5"/></svg>Dashboard</a>
+      <a href="#transactions" data-view="transactions"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h12l-2.5-2.5M17 14H5l2.5 2.5"/></svg>Transactions</a>
+      <a href="#budgets" data-view="budgets"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3.5h12v13H4zM7 7h6M7 10h6M7 13h4"/></svg>Budgets</a>
+      <a href="#bills" data-view="bills"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="4" width="12" height="13" rx="1.5"/><path d="M7 2.8v3M13 2.8v3M4 8h12M7 11h2M11 11h2M7 14h2"/></svg>Bills <span class="nav-count" id="bill-count">3</span></a>
+      <a href="#reports" data-view="reports"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17V9h4v8M8 17V4h4v13M13 17v-6h4v6M2 17.5h16"/></svg>Reports</a>
+      <a href="#goals" data-view="goals"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><circle cx="10" cy="10" r="3"/><path d="m10 10 5-5"/></svg>Goals</a>
+    </nav>
+    <div class="sidebar-bottom"><div class="secure-dot"></div><span>Your data stays on this device</span><button id="reset" title="Restore demo data">Reset demo</button></div>
+  </aside>
+  <main class="main">
+    <header class="topline"><div><div class="eyebrow" id="crumb">HOUSEHOLD OVERVIEW</div><h1 id="page-title">Good morning, Morgan family</h1></div><div class="top-actions"><span class="sync"><i></i> All changes saved</span><span class="today" id="today">NOV 27, 2026</span></div></header>
+    <div id="app" aria-live="polite"></div>
+    <footer>HEARTHLEDGER <span>·</span> A clearer view of home.</footer>
+  </main>
+  <script type="module" src="views.js"></script>
+</body>
+</html>

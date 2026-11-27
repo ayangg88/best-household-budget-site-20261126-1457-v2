@@ -1,0 +1,26 @@
+[
+  {
+    "file": "1-dashboard.jpg",
+    "path": "screenshots/1-dashboard.jpg",
+    "sha256": "b4e701df26c0919c4d312066123b7fd9779c9ea94f6f5c2c7d703b0b09811eef",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "2-transactions.jpg",
+    "path": "screenshots/2-transactions.jpg",
+    "sha256": "4bc597b48906ff7018d1de0746592b23018315e82c8cde216ff3155e97614d4e",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "3-bills.jpg",
+    "path": "screenshots/3-bills.jpg",
+    "sha256": "fba7ee62501be9aa6571566f4b3385f70c2cce71f81808aac6d37b3f32bef18d",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "4-goals-phone.jpg",
+    "path": "screenshots/4-goals-phone.jpg",
+    "sha256": "e1c2a8f0fbf023cfd2eeb50b0087152f0b9258df3d068206a5aa740081c04136",
+    "viewport": { "width": 390, "height": 844 }
+  }
+]
